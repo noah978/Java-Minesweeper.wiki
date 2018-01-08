@@ -13,4 +13,3 @@
 
 ## Known Bugs
 * Sometimes numbers surrounding mines do not appear correctly
-* You can right click on squares already revealed to have a number, and change them to flagged squares, but only once.
