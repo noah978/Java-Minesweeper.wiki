@@ -1,10 +1,8 @@
 # Minesweeper In Greenfoot/Java
 
 ## Features Remaining
-* Win condition
 * Timer
 * Score (for those who play multiple games)
-* Reset without resetting Greenfoot
 * Face Buttons (like in original Microsoft minesweeper)
 * Faster Load Time
 * Question Mark Cells
