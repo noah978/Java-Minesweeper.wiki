@@ -6,7 +6,6 @@
 * Face Buttons (like in original Microsoft minesweeper)
 * Faster Load Time
 * Question Mark Cells
-* Black/White mode
 * Re-sizable board (give user ability to change dimensions of board)
 * Sound Effects
 
