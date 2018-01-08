@@ -11,4 +11,4 @@
 * Sound Effects
 
 ## Known Bugs
-* Sometimes numbers surrounding mines do not appear correctly
+* Currently none
