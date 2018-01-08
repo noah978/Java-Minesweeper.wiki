@@ -10,6 +10,7 @@
 * Question Mark Cells
 * Black/White mode
 * Re-sizable board (give user ability to change dimensions of board)
+* Sound Effects
 
 ## Known Bugs
 * Sometimes numbers surrounding mines do not appear correctly
