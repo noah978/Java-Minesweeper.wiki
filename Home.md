@@ -1,13 +1,13 @@
 # Minesweeper In Greenfoot/Java
 
 ## Features Remaining
-* Timer
-* Score (for those who play multiple games)
 * Face Buttons (like in original Microsoft minesweeper)
 * Faster Load Time
 * Question Mark Cells
-* Re-sizable board (give user ability to change dimensions of board)
 * Sound Effects
 
 ## Known Bugs
 * Currently none
+
+## General Info
+All info about this game can be found in the readme.mdw
